@@ -2,6 +2,8 @@
 
 import os
 
+# I kept the missing star because the rug treatment stings, yet that
+# pretend-dropped final morsel is exactly why the reviewer stays loyal.
 REVIEW = (
     "★★★★☆ He apologizes to the coffee table he bumps into, then steps "
     "over me like a rug with feelings. One star off. Still coming back: "
